@@ -66,8 +66,9 @@ Optionally, a configuration file can be used for the `start` command of the Exhi
     "title": "MyOrg Component Library",
     "host": "localhost",
     "port": 4001
-  }
+  },
+  "verbose": true
 }
 ```
 
-`npx exhibitor start -c ./exh.config.json`
+`npx exhibitor start -c ./exh.config.json --verbose`
