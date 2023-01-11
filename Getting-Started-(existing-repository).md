@@ -1,4 +1,12 @@
+### Prerequisites
+
+Your repository must have `react` and `react-dom` installed (i.e. `npm i -S react react-dom`).
+
+### Installing
+
 Run `npm i -S exhibitor`
+
+### Have React components
 
 Ensure you have some React components, for example:
 
@@ -11,7 +19,9 @@ export const render = (props: { onClick: ..., color: ... }) => (
 export default render
 ```
 
-Create an exhibit file for your components:
+### Expose Your React Components to Exhibitor
+
+For more information, see the [Javascript API Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference) page.
 
 ```typescript
 // src/button.exh.ts
@@ -19,56 +29,12 @@ import exhibit from 'exhibitor'
 import Button from './button'
 
 exhibit(Button, 'Button')
-  // Define any default values for props
-  .defaults({
-    onClick: () => undefined,
-    color: 'default',
-    ...
-  })
-  // Define which props correspond to events of the component
-  .events({
-    onClick: true,
-  })
-  // Define miscellaneous options
-  .options({ group: 'Final Review' })
-  // Define variants with varying prop values
-  .variant('Green', defaultProps => ({
-    ...defaultProps,
-    color: 'green',
-  }))
-  .variant(...)
-  // Group variants together
-  .group('Large', ex => ex
-    .defaults(p => {
-      ...p,
-      size: 'large'
-    })
-    .variant('Green', p => {
-     ...
-    })
-    ...
   ...
   .build()
 ```
 
+### Start Exhibitor
+
 Run `npx exhibitor start`
 
-Optionally, a configuration file can be used for the `start` command of the Exhibitor CLI:
-
-```jsonc
-// exh.config.json
-{
-  "$schema": "https://raw.githubusercontent.com/samhuk/exhibitor/master/src/cli/config/schema.json", 
-  "include": ["./src/**/*.exh.ts"],
-  "watch": ["./src/**/*"],
-  "rootStyle": "./styles.scss",
-  "site": {
-    "title": "MyOrg Component Library",
-    "host": "localhost",
-    "port": 4001
-  },
-  "verbose": true
-}
-```
-
-`npx exhibitor start -c ./exh.config.json --verbose`
+For more information about defining and supplying configuration for Exhibitor, see the [Defining and Supplying Configuration](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration) page.
