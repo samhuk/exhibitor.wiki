@@ -22,7 +22,7 @@ The host the site will be binded to.
 
 Default: `"localhost"`
 
-`site.port` - The port the site will be binded to.
+### `site.port` - The port the site will be binded to.
 
 Default: `4001`
 
