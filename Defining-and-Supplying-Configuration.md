@@ -37,7 +37,7 @@ module.exports = {
 ### Typescript
 
 ```typescript
-import { Config } from './types'
+import { Config } from 'exhibitor'
 
 const config: Config = {
   rootStyle: './styles.scss',
