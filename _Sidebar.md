@@ -13,3 +13,7 @@
 [Defining and Supplying](https://github.com/samhuk/exhibitor/wiki/Defining-Configuration)
 
 [Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference)
+
+# Javascript API
+
+[Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference)
