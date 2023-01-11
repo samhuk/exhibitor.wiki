@@ -10,7 +10,7 @@
 
 # Configuration
 
-[Defining and Supplying](https://github.com/samhuk/exhibitor/wiki/Defining-Configuration)
+[Defining and Supplying](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration)
 
 [Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference)
 
