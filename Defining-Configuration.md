@@ -1,6 +1,6 @@
 ## Creating a Configuration File
 
-Configuration can be defined as either a JSON, Javascript, or Typescript file.
+Configuration can be defined as either a JSON, Javascript, or Typescript file. See the [Configuration Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference) for what options exist.
 
 Start by creating a configuration file of either type:
 
