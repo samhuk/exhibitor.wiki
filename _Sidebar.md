@@ -7,3 +7,9 @@
 [From Scratch](https://github.com/samhuk/exhibitor/wiki/Getting-Started-(from-scratch))
 
 [Existing Repository](https://github.com/samhuk/exhibitor/wiki/Getting-Started-(existing-repository))
+
+# Configuration
+
+[Defining and Supplying](https://github.com/samhuk/exhibitor/wiki/Defining-Configuration)
+
+[Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference)
