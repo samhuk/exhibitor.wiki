@@ -17,3 +17,7 @@
 # Javascript API
 
 [Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference)
+
+# Testing
+
+[Accessibility](https://github.com/samhuk/exhibitor/wiki/Accessibility-Testing)
