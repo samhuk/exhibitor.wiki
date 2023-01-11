@@ -1,1 +1,115 @@
-WIP
+The Exhibitor Javascript API allows you to describe how your React components are exposed to Exhibitor.
+
+## `exhibit`
+
+The most important part of the API. This is a function accepting your React component and provides an API to describe how it is exposed to Exhibitor.
+
+**Important Note:** Be sure to end your component exhibit with a call to `.build()`.
+
+Example:
+
+```typescript
+import exhibit from 'exhibitor'
+
+import Button from './button'
+
+exhibit(Button, 'Button')
+```
+
+`exhibit` returns an API that you use to build-up your component's exhibit:
+
+### `defaults`
+
+Specifies the default props for any proceeding component variants.
+
+Example:
+
+```typescript
+exhibit(Button, 'Button')
+  .defaults({
+    onClick: () => undefined,
+    color: 'default',
+    iconPosition: 'left',
+    text: 'Button Text',
+    size: 'normal',
+    disabled: false,
+  })
+```
+
+### `options`
+
+Miscellaneous options for the exhibit.
+
+Example:
+
+```typescript
+exhibit(Button, 'Button')
+  .options({ group: 'Final Review' })
+```
+
+### `events`
+
+Specifies what props of the component correspond to event handlers. For example, this will most likely be functions like `onClick`, `onKeyPress`, `onValueChange`, etc.
+
+When these events occur while the component is being interacted with in the Exhibitor Site, the calls to these event handler functions will be logged in the **Event Log** bottom-bar panel.
+
+![image](https://user-images.githubusercontent.com/10605534/211816745-5b0917db-2780-434d-b2cd-a3edc975d445.png)
+
+### `variant`
+
+Specifies a variant of the component. This enables you to show the component with varying props.
+
+Example (if default props are defined):
+
+```typescript
+exhibit(Button, 'Button')
+  .defaults({ ... })
+  .variant('green', defaultProps => ({
+    ...defaultProps,
+    color: ButtonColor.GREEN,
+  }))
+```
+
+Example (if default props are *not* defined):
+
+```typescript
+exhibit(Button, 'Button')
+  .variant('green', { ... })
+```
+
+## Complete Example
+
+```typescript
+import exhibit from 'exhibitor'
+
+import Button from './button'
+
+exhibit(Button, 'Button')
+  .events({
+    onClick: true,
+  })
+  .defaults({
+    onClick: () => undefined,
+    color: 'default',
+    iconPosition: 'left',
+    text: 'Button Text',
+    size: 'normal',
+    disabled: false,
+  })
+  .options({ group: 'Final Review' })
+  .variant('green', p => ({
+    ...p,
+    color: 'green',
+  }))
+  .variant('large', p => ({
+    ...p,
+    size: 'large',
+  }))
+  .variant('with icon', p => ({
+    ...p,
+    iconName: 'paper-plane',
+    text: 'Send',
+  }))
+  .build()
+
+```
