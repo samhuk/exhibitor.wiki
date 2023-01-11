@@ -55,6 +55,16 @@ When these events occur while the component is being interacted with in the Exhi
 
 ![image](https://user-images.githubusercontent.com/10605534/211816745-5b0917db-2780-434d-b2cd-a3edc975d445.png)
 
+Example:
+
+```typescript
+exhibit(Button, 'Button')
+  .events({
+    onClick: true,
+    onValueChange: true,
+  })
+```
+
 ### `variant`
 
 Specifies a variant of the component. This enables you to show the component with varying props.
@@ -75,6 +85,30 @@ Example (if default props are *not* defined):
 ```typescript
 exhibit(Button, 'Button')
   .variant('green', { ... })
+```
+
+### `group`
+
+Specify a group of variants. This is useful for grouping variant together that share common base props. For example, if your component has a "darkMode" prop, a "dark" and "light" variant group can be defined.
+
+Groups are represented accordingly in the Exhibitor Site:
+
+![image](https://user-images.githubusercontent.com/10605534/211835670-a702af87-bff7-4b5c-8a2d-79057058a26c.png)
+
+Example:
+
+```typescript
+exhibit(Button, 'Button')
+  .group('large', ex => ex
+    .variant('w/o icon', defaultProps => {
+      ...defaultProps,
+      size: 'large',
+    })
+    .variant('w/o icon', defaultProps => {
+      ...defaultProps,
+      size: 'large',
+      iconName: 'paper-plane',
+    }))
 ```
 
 ## Complete Example
@@ -111,5 +145,4 @@ exhibit(Button, 'Button')
     text: 'Send',
   }))
   .build()
-
 ```
