@@ -46,7 +46,7 @@ Along with esbuild's default handling of .js, .jsx, .ts, .tsx, and .css files, E
 
 This configuration option allows you to extend or completely override Exhibitor's use of esbuild for your component library.
 
-### Example (JSON)
+### Complete Example (JSON)
 
 ```json
 {
