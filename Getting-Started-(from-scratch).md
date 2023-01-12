@@ -16,7 +16,11 @@ For Windows:
 mkdir my-component-library && cd my-component-library && npm init -y && npm i -S exhibitor && npx exhibitor init
 ```
 
-This will create a new directory called "my-component-library", then installs some required packages including Exhibitor. It then runs the `init` command of the Exhibitor CLI which performs a series of setup steps such as creating a blank Exhibitor Configuration file, an example component, and ensuring that required packages have been installed.
+This will create a new directory, "my-component-library", then initializes a new npm project and installs Exhibitor. It then uses Exhibitor CLI's `init` command to perform a series of setup steps such as:
+
+* Creating a blank Exhibitor Configuration file
+* A simple example React component
+* Ensures that required packages have been installed.
 
 For information on how to define and supply configuration for the Exhibitor CLI, see the [Defining and Supplying Configuration](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration) page.
 
