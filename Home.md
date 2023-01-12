@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="padding-bottom: 20px">
   <img src="https://github.com/samhuk/exhibitor/raw/master/img/img1.png" />
 </div>
 
