@@ -40,7 +40,7 @@ Default: `false`
 
 ### `esbuildConfig`
 
-[esbuild options](https://esbuild.github.io/api) to supply to esbuild for building your component library. This is useful if your component library requires [esbuild plugins](https://esbuild.github.io/plugins/) or [loaders](https://esbuild.github.io/content-types/) to be built. Note that some options are excluded such as `format`, since these must be set internally by Exhibitor.
+[esbuild options](https://esbuild.github.io/api) to supply to esbuild for building your component library. This is useful if your component library requires [plugins](https://esbuild.github.io/plugins/) or [loaders](https://esbuild.github.io/content-types/) to be built. Note that some options are excluded such as `format`, since these must be set internally by Exhibitor.
 
 Along with esbuild's default handling of .js, .jsx, .ts, .tsx, and .css files, Exhibitor by default extends esbuild to handle some common scenarios such as a [file loader](https://esbuild.github.io/content-types/#external-file) for font files (.ttf, .woff, .woff2), and a [plugin](https://github.com/glromeo/esbuild-sass-plugin) to handle SCSS/SASS stylesheets.
 
