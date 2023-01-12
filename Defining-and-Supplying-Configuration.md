@@ -58,4 +58,6 @@ Your configuration file can be supplied to the Exhibitor CLI like so:
 ```
 npx exhibitor start --config="./exh.config.json"
 npx exhibitor start -c "./exh.config.json"
+npx exhibitor start -c "./exh.config.ts"
+...
 ```
