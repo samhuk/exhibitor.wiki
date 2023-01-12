@@ -6,27 +6,14 @@ Your repository must have `react` and `react-dom` installed (i.e. `npm i -S reac
 
 Run `npm i -S exhibitor`
 
-### Have React components
-
-Ensure you have some React components, for example:
-
-```tsx
-// src/button.tsx
-import './button.scss'
-export const render = (props: { onClick: ..., color: ... }) => (
-  <button>...</button>
-)
-export default render
-```
-
-### Expose Your React Components to Exhibitor
+### Expose Your FunctionalReact Components to Exhibitor
 
 For more information, see the [Javascript API Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference) page.
 
 ```typescript
 // src/button.exh.ts
 import exhibit from 'exhibitor'
-import Button from './button'
+import Button from './button' // button.[j|t]sx React component
 
 exhibit(Button, 'Button')
   ...
