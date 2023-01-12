@@ -6,7 +6,7 @@ Your repository must have `react` and `react-dom` installed (i.e. `npm i -S reac
 
 Run `npm i -S exhibitor`
 
-### Expose Your FunctionalReact Components to Exhibitor
+### Expose Your Functional React Components to Exhibitor
 
 For more information, see the [Javascript API Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference) page.
 
