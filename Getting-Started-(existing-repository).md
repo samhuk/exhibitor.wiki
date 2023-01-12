@@ -8,8 +8,6 @@ Run `npm i -S exhibitor`
 
 ### Expose Your Functional React Components to Exhibitor
 
-For more information, see the [Javascript API Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference) page.
-
 ```typescript
 // src/button.exh.ts
 import exhibit from 'exhibitor'
@@ -19,6 +17,8 @@ exhibit(Button, 'Button')
   ...
   .build()
 ```
+
+For more information about `exhibit()`, see the [Javascript API Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference) page.
 
 ### Start Exhibitor
 
