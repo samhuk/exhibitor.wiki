@@ -44,6 +44,8 @@ Default: `false`
 
 Along with esbuild's default handling of .js, .jsx, .ts, .tsx, and .css files, Exhibitor by default extends esbuild to handle some common scenarios such as a [file loader](https://esbuild.github.io/content-types/#external-file) for font files (.ttf, .woff, .woff2), and a [plugin](https://github.com/glromeo/esbuild-sass-plugin) to handle SCSS/SASS stylesheets.
 
+This configuration option allows you to extend or completely override Exhibitor's use of esbuild for your component library.
+
 ### Example (JSON)
 
 ```json
