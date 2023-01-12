@@ -24,4 +24,4 @@ For more information about `exhibit()`, see the [Javascript API Reference](https
 
 Run `npx exhibitor start`
 
-For more information about defining and supplying configuration for Exhibitor, see the [Defining and Supplying Configuration](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration) page.
+For more information about defining and supplying configuration for Exhibitor CLI, see the [Defining and Supplying Configuration](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration) page.
