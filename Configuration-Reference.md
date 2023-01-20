@@ -58,7 +58,7 @@ This configuration option allows you to extend or completely override Exhibitor'
 
 ```json
 {
-  "$schema": "https://raw.githubusercontent.com/samhuk/exhibitor/master/src/cli/config/schema.json",
+  "$schema": "https://raw.githubusercontent.com/samhuk/exhibitor/master/src/common/config/schema.json",
   "include": ["./src/**/*.exh.ts"],
   "watch": ["./src/**/*"],
   "site": {
