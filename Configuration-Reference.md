@@ -4,6 +4,12 @@ Optional list of glob patterns to select component exhibit files. This is relati
 
 Default: `["./**/*.exh.ts"]`
 
+### `Include`
+
+Optional list of glob patterns to ignore component exhibit files. This is relative to where the config file is.
+
+Default: `[]`
+
 ### `watch`
 
 Optional list of glob patterns to select files/dirs to watch for changes in order to live-reload the exhibitor site. This is relative to where the config file is. If defined, this must contain at least one entry.
