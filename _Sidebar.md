@@ -23,3 +23,5 @@
 [Accessibility](https://github.com/samhuk/exhibitor/wiki/Accessibility-Testing)
 
 [Responsiveness](https://github.com/samhuk/exhibitor/wiki/Responsiveness-Testing)
+
+[Playwright](https://github.com/samhuk/exhibitor/wiki/Playwright-Testing)
