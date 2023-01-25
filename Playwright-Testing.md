@@ -2,7 +2,7 @@ Exhibitor allows you to end-to-end (e2e) test your components with [Playwright](
 
 Playwright is a tool that lets you write e2e tests that use your component like a user would. You may have heard of or used similar tools like [cypress](https://www.cypress.io/) or [selenium](https://www.selenium.dev/).
 
-Note that Playwright testing is a beta feature and is under active development.
+Note that Playwright testing is a **beta feature** and is under active development.
 
 ### Setup
 
