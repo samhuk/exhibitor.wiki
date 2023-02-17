@@ -6,14 +6,24 @@ The most important part of the API. This is a function accepting your React comp
 
 **Important Note:** Be sure to end your component exhibit with a call to `.build()`.
 
-Example:
+Examples:
 
 ```typescript
+// button.exh.ts
+
 import exhibit from 'exhibitor'
 
-import Button from './button'
+import Button from './button' // I.e. ./button.[t|j]sx
 
 exhibit(Button, 'Button')
+```
+
+```typescript
+// button.exh.tsx
+
+import exhibit from 'exhibitor'
+
+exhibit(() => <div>Hello World!</div>, 'Button') // Inline component (not advised).
 ```
 
 `exhibit` returns an API that you use to build-up your component's exhibit:
