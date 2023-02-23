@@ -19,11 +19,13 @@ Note that Playwright testing is a **beta feature** and is under active developme
     import { preparePlaywrightTest } from 'exhibitor'
 
     test('has title (should pass)', async ({ page }) => {
+      // This ensures that the browser page shows the correct component
       await preparePlaywrightTest(page)
-
+      // Find the component
       const buttonEl = await page.$('.cl-button')
+      // Measure a value/behavoir
       const buttonTextContent = await buttonEl.textContent()
-
+      // Assert measured value/behavoir is correct
       await expect(buttonTextContent).toBe('Button Text')
     })
     ```
