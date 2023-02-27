@@ -34,11 +34,21 @@ The port the site will be binded to.
 
 Default: `4001`
 
+### `rootStyles`
+
+Optional path or paths to a CSS or SCSS stylesheet to include as a root style. This is useful for defining styles shared by all components, i.e. icon/style libraries like font-awesome, muicons, bootstrap, or your own.
+
+Default: `undefined` (no root styles)
+
+Example: `"./assets/scss/index.scss"`, `["./assets/scss/index.scss", "./assets/fontawesome/icons.scss"]`
+
 ### `rootStyle`
+
+**Note: Deprecated - Use `rootStyles` instead**
 
 Optional path to a CSS or SCSS stylesheet to include as a root style. This is useful for defining styles shared by all components, i.e. icon/style libraries like font-awesome, muicons, bootstrap, or your own.
 
-Default: `undefined` (no root styles)
+Default: `undefined` (no root style)
 
 ### `verbose`
 
@@ -66,7 +76,7 @@ This configuration option allows you to extend or completely override Exhibitor'
     "port": 4001,
     "title": "My Component Library"
   },
-  "rootStyle": "./styles.scss",
+  "rootStyles": ["./assets/scss/index.scss"],
   "verbose": true
 }
 ```
