@@ -10,7 +10,7 @@ Defining configuration as JSON is optimal for simple uses of Exhibitor or if the
 
 ```json
 {
-  "$schema": "./schema.json",
+  "$schema": "https://raw.githubusercontent.com/samhuk/exhibitor/master/src/common/config/schema.json",
   "rootStyle": "./styles.scss",
   "site": {
     "port": 4002,
