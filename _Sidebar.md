@@ -29,3 +29,5 @@
 # Demo Deployment
 
 [Guide](https://github.com/samhuk/exhibitor/wiki/Demo-Deployment)
+
+[demo.exhibitor.dev](https://demo.exhibitor.dev/)
