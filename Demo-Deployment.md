@@ -65,4 +65,4 @@ NOTE: This feature is in **Alpha** status and so production/important use is dis
   * Certbot will contact Let's Encrypt and request a new HTTPS certificate for your domain. If successful, then by default your HTTPS certificate details will be saved to `./.exh/demo/certbot`.
 * Build the Docker images: `sudo docker compose -f ./.exh/demo/docker-compose.yaml build`
 * Run it: `sudo docker compose -f ./.exh/demo/docker-compose.yaml up`
-* By default, the Exhibitor Site will now be accessible at http://localhost:80 *and* http://localhost:443. If you are deploying to a VM (say in the cloud), ensure that port 80 and port 443 ingress and egress network traffic is not blocked.
+* By default, the Exhibitor Site will now be accessible at http://localhost:80 *and* https://localhost:443. If you are deploying to a VM (say in the cloud), ensure that port 80 and port 443 ingress and egress network traffic is not blocked.
