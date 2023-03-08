@@ -1,4 +1,4 @@
-You can build and deploy Exhibitor as a static site to demo your component library. You can see a live example of this over at https://demo.exhibitor.dev.
+You can build and deploy Exhibitor as a static site to demo your component library. You can see a live example of this over at https://demo.exhibitor.dev and the repository that is used for it over at https://github.com/samhuk/exhibitor-demo.
 
 NOTE: This feature is in **Alpha** status and so production/important use is discouraged.
 
