@@ -25,3 +25,7 @@
 [Responsiveness](https://github.com/samhuk/exhibitor/wiki/Responsiveness-Testing)
 
 [Playwright](https://github.com/samhuk/exhibitor/wiki/Playwright-Testing)
+
+# Demo Deployment
+
+[Guide](https://github.com/samhuk/exhibitor/wiki/Demo-Deployment)
