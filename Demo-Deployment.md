@@ -61,7 +61,7 @@ NOTE: This feature is in **Alpha** status and so production/important use is dis
   ```
   * Note: Failure to specify at least one entry for `httpsDomains` will result in a configuration validation error.
 * Build the demo deployment files: `npx exhibitor demo`
-* Run [certbot](https://certbot.eff.org/) with your domain(s) as the last argument: `docker compose -f .exh/demo/docker-compose.certbot.yaml run --rm certbot certonly --webroot --webroot-path /var/www/certbot/ -d demo.example.org`
+* Run [certbot](https://certbot.eff.org/) with your domain(s) as the last argument: `sudo docker compose -f .exh/demo/docker-compose.certbot.yaml run --rm certbot certonly --webroot --webroot-path /var/www/certbot/ -d demo.example.org`
   * Certbot will contact Let's Encrypt and request a new HTTPS certificate for your domain. If successful, then by default your HTTPS certificate details will be saved to `./.exh/demo/certbot`.
 * Build the Docker images: `sudo docker compose -f ./.exh/demo/docker-compose.yaml build`
 * Run it: `sudo docker compose -f ./.exh/demo/docker-compose.yaml up`
