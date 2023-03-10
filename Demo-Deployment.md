@@ -24,7 +24,7 @@ NOTE: This feature is in **Alpha** status and so production/important use is dis
   * Visit https://docs.docker.com/engine/install/ for guidance for your particular OS.
 
 ### Repository Setup
-* Clone your component library (with Exhibitor) code repository onto the host machine your would like to deploy the demo instance on. For example: `git clone https://github.com/your-user-name/your-repo-name.git`
+* Clone your component library (with Exhibitor) code repository onto the host machine you would like to deploy the demo instance on. For example: `git clone https://github.com/your-user-name/your-repo-name.git`
 * cd into your new cloned repository directory: `cd your-repo-name`
 * Download your repository's NPM dependencies: `npm install`
 * It is advised to have a `demo` npm script that runs the `demo` Exhibitor CLI script with your desired arguments. For example:
