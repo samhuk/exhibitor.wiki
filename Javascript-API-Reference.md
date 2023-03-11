@@ -79,11 +79,11 @@ exhibit(Button, 'Button')
 
 Specifies a variant of the component. This enables you to show the component with varying props.
 
-Example (if default props are defined):
+Example (if default props *are* defined):
 
 ```typescript
 exhibit(Button, 'Button')
-  .defaults({ ... })
+  .defaults({ color: 'blue' })
   .variant('green', defaultProps => ({
     ...defaultProps,
     color: ButtonColor.GREEN,
@@ -94,7 +94,35 @@ Example (if default props are *not* defined):
 
 ```typescript
 exhibit(Button, 'Button')
-  .variant('green', { ... })
+  .variant('green', ({ ... }))
+```
+
+### `propModifiers`
+
+Prop Modifiers allow you to render inputs in the Exhibitor Site that allow the props of a component Variant to be dynamically changed.
+
+How it looks:
+
+![image](https://user-images.githubusercontent.com/10605534/224495617-9255df14-34e5-4497-8c5d-3ae6a61a8378.png)
+
+Example:
+
+```typescript
+import { PropModifierType } from 'exhibitor'
+
+exhibit(Button, 'Button')
+  .defaults({ ... })
+  .propModifiers([
+    {
+      label: 'Color',
+      type: PropModifierType.SELECT,
+      options: ['blue', 'green', 'red', 'yellow'],
+      // Tells Exhibitor how this prop is retrieved from props
+      init: props => props.variant,
+      // Tells Exhibitor how this prop's value is set to props
+      apply: (newColor, currentProps) => ({ ...currentProps, color: newColor }),
+    },
+  ])
 ```
 
 ### `group`
