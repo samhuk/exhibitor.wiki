@@ -14,7 +14,7 @@
 
 <details><summary><a href="https://github.com/samhuk/exhibitor/wiki/Configuration-Reference">Reference</a></summary>
 
-* include](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#include)
+* [include](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#include)
 * [exclude](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#exclude)
 * [watch](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#watch)
 * [site.title](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#sitetitle)
