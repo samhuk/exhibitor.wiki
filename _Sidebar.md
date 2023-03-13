@@ -12,7 +12,19 @@
 
 [Defining and Supplying](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration)
 
-[Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference)
+<details><summary><a href="https://github.com/samhuk/exhibitor/wiki/Configuration-Reference">Reference</a></summary>
+
+* include](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#include)
+* [exclude](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#exclude)
+* [watch](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#watch)
+* [site.title](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#sitetitle)
+* [site.host](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#sitehost)
+* [site.port](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#siteport)
+* [rootStyles](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#rootstyles)
+* [verbose](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#verbose)
+* [esbuildConfig](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference#esbuildconfig)
+
+</details>
 
 # Javascript API
 
