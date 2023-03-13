@@ -149,11 +149,22 @@ exhibit(Button, 'Button')
     }))
 ```
 
+### `build`
+
+A call to `.build()` must be the last call after *all* desired calls to functions off of `exhibit(...)` are done.
+
+Example:
+
+```typescript
+exhibit(Button, 'Button')
+  ...
+  .build()
+```
+
 ## Complete Example
 
 ```typescript
 import exhibit from 'exhibitor'
-
 import Button from './button'
 
 exhibit(Button, 'Button')
