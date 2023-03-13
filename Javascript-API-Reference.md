@@ -103,7 +103,7 @@ Prop Modifiers allow you to render inputs in the Exhibitor Site that allow the p
 
 How it looks:
 
-![image](https://user-images.githubusercontent.com/10605534/224495617-9255df14-34e5-4497-8c5d-3ae6a61a8378.png)
+![image](https://user-images.githubusercontent.com/10605534/224818024-f9db676e-e3ba-4d18-a9c5-f79374116d21.png)
 
 Example:
 
@@ -180,6 +180,15 @@ exhibit(Button, 'Button')
     disabled: false,
   })
   .options({ group: 'Final Review' })
+  .propModifiers([
+    {
+      label: 'Color',
+      type: PropModifierType.SELECT,
+      options: ['default', 'blue', 'green', 'red', 'yellow'],
+      init: props => props.variant,
+      apply: (newColor, currentProps) => ({ ...currentProps, color: newColor }),
+    },
+  ])
   .variant('green', p => ({
     ...p,
     color: 'green',
