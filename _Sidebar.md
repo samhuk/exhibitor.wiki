@@ -28,7 +28,18 @@
 
 # Javascript API
 
-[Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference)
+<details><summary><a href="https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference">Reference</a></summary>
+
+* [exhibit](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#exhibit)
+  * [defaults](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#defaults)
+  * [options](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#options)
+  * [events](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#events)
+  * [variant](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#variant)
+  * [propModifiers](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#propmodifiers)
+  * [group](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#group)
+  * [build](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference#build)
+
+</details>
 
 # Testing
 
