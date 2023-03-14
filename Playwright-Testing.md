@@ -10,7 +10,7 @@ Note that Playwright testing is a **beta feature** and is under active developme
 
 ### Declaring Tests
 
-2. Create a .spec.ts file for your component. For example:
+2. Create a `.spec.ts` file for your component. For example:
 
     ```typescript
     // button.spec.ts
