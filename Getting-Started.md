@@ -1,11 +1,12 @@
 ### Prerequisites
 
-Exhibitor is powered by [Node.js](https://nodejs.org/en/). Ensure you have it installed before proceeding.
+* Exhibitor is powered by [Node.js](https://nodejs.org/en/). Ensure you have Node.js installed on your system.
+* Ensure that you have a directory that represents an NPM package. If unsure:
+  * Create or `cd` to the directory you would like to have your component library within. For example: `cd my-component-library`
+  * Initialize the directory as an NPM package (to be able to install NPM dependencies): `npm init -y`
 
 ### Manually
 
-* Create or `cd` to the directory you would like to have your component library within.
-* Initialize a new NPM package (to be able to install NPM dependencies): `npm init -y`
 * Install `exhibitor`, `react`, and `react-dom`: `npm i -S exhibitor react react-dom`
 * Create a React component:
 
@@ -43,7 +44,7 @@ Exhibitor is powered by [Node.js](https://nodejs.org/en/). Ensure you have it in
 
 ### `init` CLI command
 
-The CLI `init` command will automatically perform the steps required to get a simple component up and running with Exhibitor integration.
+The CLI `init` command will automatically perform the steps required to get a simple component library up and running with Exhibitor ready to use.
 
 In the parent directory that you want to create the component library in:
 
