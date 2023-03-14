@@ -6,7 +6,11 @@ Note that Playwright testing is a **beta feature** and is under active developme
 
 ### Setup
 
-1. Install the required Playwright packages within your component library package: `npm i --save-dev playwright-core @playwright/test`
+1. Install the required Playwright packages within your component library package:
+
+    ```
+    npm i --save-dev playwright-core @playwright/test
+    ```
 
 ### Declaring Tests
 
