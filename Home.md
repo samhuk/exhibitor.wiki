@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/samhuk/exhibitor/blob/master/img/wordmark-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/samhuk/exhibitor/blob/master/img/wordmark-light.png">
+    <img alt="Exhibitor" src="./img/wordmark-light.png">
+  </picture>
+</p>
+
 <div align="center" style="margin-bottom: 20px">
   <img src="https://github.com/samhuk/exhibitor/raw/master/img/img1.png" />
 </div>
