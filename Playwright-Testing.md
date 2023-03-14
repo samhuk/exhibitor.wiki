@@ -33,7 +33,7 @@ NOTE: Playwright testing is in **Beta** status and is under active development.
       await expect(buttonTextContent).toBe('Button Text')
     })
     ```
-3. Reference your .spec.ts file within your component exhibit:
+3. Reference your test file within your Component Exhibit file:
 
     ```typescript
     exhibit(Button, 'Button')
