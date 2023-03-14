@@ -1,10 +1,5 @@
-# Overview
-
 [Home](https://github.com/samhuk/exhibitor/wiki)
-
-# Getting Started
-
-[From Scratch](https://github.com/samhuk/exhibitor/wiki/Getting-Started-(from-scratch))
+[Getting Started](https://github.com/samhuk/exhibitor/wiki/Getting-Started)
 
 [Existing Repository](https://github.com/samhuk/exhibitor/wiki/Getting-Started-(existing-repository))
 
