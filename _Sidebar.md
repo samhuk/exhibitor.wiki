@@ -1,4 +1,5 @@
 [Home](https://github.com/samhuk/exhibitor/wiki)
+
 [Getting Started](https://github.com/samhuk/exhibitor/wiki/Getting-Started)
 
 [Existing Repository](https://github.com/samhuk/exhibitor/wiki/Getting-Started-(existing-repository))
