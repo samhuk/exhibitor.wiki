@@ -2,7 +2,7 @@
 
 Optional list of glob patterns to select component exhibit files. This is relative to where the config file is. If defined, this must contain at least one entry.
 
-Default: `["./**/*.exh.ts"]`
+Default: `["./**/*.exh.ts", "./**/*.exh.tsx"]`
 
 ### `exclude`
 
