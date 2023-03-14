@@ -7,7 +7,7 @@
 
 ### Manually
 
-* Install `exhibitor`, `react`, and `react-dom`: `npm i -S exhibitor react react-dom`
+* Install NPM dependencies: `npm i -S exhibitor react react-dom`
 * Create a React component:
 
   ```tsx
