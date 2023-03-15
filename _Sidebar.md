@@ -4,7 +4,7 @@
 
 # Configuration
 
-[How To Provide](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration)
+[How to Provide](https://github.com/samhuk/exhibitor/wiki/How-to-Provide-Configuration)
 
 <details><summary><a href="https://github.com/samhuk/exhibitor/wiki/Configuration-Reference">Reference</a></summary>
 
