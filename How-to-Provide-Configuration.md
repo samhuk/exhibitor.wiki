@@ -2,15 +2,11 @@
 
 The Exhibitor CLI allows you to customize the behavior of various commands, such as `start` and `demo`.
 
-Configuration is provided to the Exhibitor CLI via a file, and certain properties can be overridden by CLI command arguments.
+Configuration is provided via a file. Certain properties can be overridden by CLI command arguments.
 
 File paths defined in a configuration file are relative to the path of the configuration file.
 
-If difficulties are encountered whilst providing configuration for the Exhibitor CLI, try enabling verbose mode. For example:
-
-```
-npx exhibitor start --config="exh.config.json" --verbose
-```
+If difficulties are encountered whilst providing configuration for the Exhibitor CLI, try enabling verbose mode by adding the `--verbose` command argument. For example: `npx exhibitor start --config="./exh.config.json" --verbose`. This will print a detailed list of steps that Exhibitor CLI is performing.
 
 ## Creating a Configuration File
 
