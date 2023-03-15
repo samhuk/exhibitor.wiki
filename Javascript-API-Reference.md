@@ -101,14 +101,14 @@ exhibit(Button, 'Button')
 
 Prop Modifiers allow you to render inputs in the Exhibitor Site that allow the props of a component Variant to be dynamically changed.
 
-How it looks:
+How they look:
 
 ![image](https://user-images.githubusercontent.com/10605534/224818024-f9db676e-e3ba-4d18-a9c5-f79374116d21.png)
 
-Example:
+Example (explicitly):
 
 ```typescript
-import { PropModifierType } from 'exhibitor'
+import { PropModifierType} from 'exhibitor'
 
 exhibit(Button, 'Button')
   .defaults({ ... })
@@ -122,6 +122,18 @@ exhibit(Button, 'Button')
       // Tells Exhibitor how this prop's value is set to props
       apply: (newColor, currentProps) => ({ ...currentProps, color: newColor }),
     },
+  ])
+```
+
+Example (helper function):
+
+```typescript
+import { simpleSelectModifier } from 'exhibitor'
+
+exhibit(Button, 'Button')
+  .defaults({ ... })
+  .propModifiers([
+    simpleSelectModifier('color', ['blue', 'green', 'red', 'yellow']),
   ])
 ```
 
