@@ -8,9 +8,11 @@ File paths defined in a configuration file are relative to the path of the confi
 
 If difficulties are encountered whilst providing configuration for the Exhibitor CLI, try enabling verbose mode by adding the `--verbose` command argument. For example: `npx exhibitor start --config="./exh.config.json" --verbose`. This will print a detailed list of steps that Exhibitor CLI is performing.
 
+See the [Configuration Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference) for what options exist.
+
 ## Creating a Configuration File
 
-Configuration can be defined as either a JSON, Javascript, or Typescript file. See the [Configuration Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference) for what options exist.
+Configuration can be defined as either a JSON, Javascript, or Typescript file.
 
 Start by creating a configuration file of either type:
 
@@ -69,5 +71,8 @@ Your configuration file can be supplied to the Exhibitor CLI like so:
 npx exhibitor start --config="./exh.config.json"
 npx exhibitor start -c "./exh.config.json"
 npx exhibitor start -c "./exh.config.ts"
-...
 ```
+
+## Next Steps
+
+See the [Configuration Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference) for what configuration options exist.
