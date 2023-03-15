@@ -1,3 +1,9 @@
+## Introduction
+
+The Exhibitor CLI allows you to customize the behavior of various commands, such as `start` and `demo`.
+
+Configuration is provided to the Exhibitor CLI via a file, and certain properties can be overridden by CLI command arguments.
+
 ## Creating a Configuration File
 
 Configuration can be defined as either a JSON, Javascript, or Typescript file. See the [Configuration Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference) for what options exist.
@@ -6,7 +12,7 @@ Start by creating a configuration file of either type:
 
 ### JSON
 
-Defining configuration as JSON is optimal for simple uses of Exhibitor or if the extra capabilities that a programming language provides is not required for your use.
+Defining configuration as JSON is optimal for simple uses of Exhibitor or if the extra capabilities that Javascript/Typescript provides is not required.
 
 ```json
 {
