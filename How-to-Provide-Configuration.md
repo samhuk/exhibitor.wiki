@@ -4,6 +4,14 @@ The Exhibitor CLI allows you to customize the behavior of various commands, such
 
 Configuration is provided to the Exhibitor CLI via a file, and certain properties can be overridden by CLI command arguments.
 
+File paths defined in a configuration file are relative to the path of the configuration file.
+
+If difficulties are encountered whilst providing configuration for the Exhibitor CLI, try enabling verbose mode. For example:
+
+```
+npx exhibitor start --config="exh.config.json" --verbose
+```
+
 ## Creating a Configuration File
 
 Configuration can be defined as either a JSON, Javascript, or Typescript file. See the [Configuration Reference](https://github.com/samhuk/exhibitor/wiki/Configuration-Reference) for what options exist.
