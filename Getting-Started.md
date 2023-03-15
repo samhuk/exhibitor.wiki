@@ -22,7 +22,7 @@
 
   ```typescript
   // hello-world.exh.tsx
-  import exhibit from 'exhibitor'
+  import exhibit, { simpleTextInputModifier } from 'exhibitor'
   import Greeting from './hello-world.tsx
 
   exhibit(Greeting, 'Greeting')
@@ -30,12 +30,7 @@
       name: 'Hacker'
     })
     .propModifiers([
-      {
-        label: 'Name',
-        type: PropModifierType.TEXT_INPUT,
-        init: props => props.name,
-        apply: (newName, currentProps) => ({ ...currentProps, name: newName}),
-      },
+      simpleTextInputModifier('name'),
     ])
     .build()
   ```
