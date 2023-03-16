@@ -11,19 +11,19 @@
 * Create a React component:
 
   ```tsx
-  // hello-world.tsx
+  // greeting.tsx
   import React from 'react'
 
   export const Greeting = (props: { name: string }) => (
-    <div>Hello <b>${props.name}!</b></div>
+    <div>Hello <b>${props.name}</b>!</div>
   )
   ```
 * Create an exhibit for your component:
 
   ```typescript
-  // hello-world.exh.tsx
+  // greeting.exh.tsx
   import exhibit, { simpleTextInputModifier } from 'exhibitor'
-  import Greeting from './hello-world.tsx
+  import Greeting from './greeting.tsx
 
   exhibit(Greeting, 'Greeting')
     .defaults({
