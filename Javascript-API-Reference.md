@@ -103,7 +103,7 @@ Prop Modifiers allow you to render inputs in the Exhibitor Site that allow the p
 
 How they look:
 
-![image](https://user-images.githubusercontent.com/10605534/224818024-f9db676e-e3ba-4d18-a9c5-f79374116d21.png)
+![image](https://user-images.githubusercontent.com/10605534/225649967-f44d2e93-4ef4-4259-8d4b-49fb6d0726f3.png)
 
 Example (explicitly):
 
