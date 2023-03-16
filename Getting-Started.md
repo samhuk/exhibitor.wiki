@@ -61,6 +61,6 @@ mkdir my-component-library && cd my-component-library && npm init -y && npm i -S
 
 ### Next Steps
 
-For information on how to define and supply configuration for Exhibitor (e.g. for the `start` Exhibitor CLI command), see the [Defining and Supplying Configuration](https://github.com/samhuk/exhibitor/wiki/Defining-and-Supplying-Configuration) page.
+For information on how to provide configuration for Exhibitor (e.g. for the `start` Exhibitor CLI command), see the [How to Provide Configuration](https://github.com/samhuk/exhibitor/wiki/How-to-Provide-Configuration) page.
 
 For more information on the Javascript API (e.g. for the `exhibit(...)` function), see the [Javascript API Reference](https://github.com/samhuk/exhibitor/wiki/Javascript-API-Reference) page
