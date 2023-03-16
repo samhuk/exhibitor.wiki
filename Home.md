@@ -12,6 +12,6 @@
 
 Exhibitor is a React component workshop. It shows your React components within a hot-reloading web app whilst you create them. You may have heard of similar tools in this space such as [Storybook](https://storybook.js.org/) and [Ladle](https://ladle.dev/). Exhibitor aims to focus on speed, simplicity and ease-of-use.
 
-See the live demo at https://demo.exhibitor.dev.
+See a live demo at https://demo.exhibitor.dev.
 
 See the [Getting Started](https://github.com/samhuk/exhibitor/wiki/Getting-Started) page.
